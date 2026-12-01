@@ -1,42 +1,117 @@
-main{
-    max-width: 840px;
-    margin: 0 auto;
-}
+/* CONTACT US PAGE */
 
-nav{
-    background-color: #000;
+/* Company contact information */
+.company-contact {
+    margin: 2rem 0;
     padding: 1rem;
 }
 
-aside{
-    width: 20rem;
-    margin: 1rem;
+.contact-info {
+    line-height: 1.8;
+}
+
+.company-contact iframe {
+    width: 100%;
+    max-width: 600px;
+    border: none;
+    display: block;
+    margin: 1rem auto;
+}
+
+/* Employee profiles */
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.employee-gallery figure {
+    margin: 0;
+    text-align: center;
+}
+
+.employee-gallery img {
+    width: 100%;
+    max-width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.employee-gallery figcaption {
+    font-weight: bold;
+    margin-top: 0.7rem;
+}
+
+/* Contact form */
+.contact-form {
+    max-width: 650px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-item input,
+.form-item textarea {
+    padding: 0.8rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.contact-form fieldset {
     padding: 1rem;
-    text-align: center;
-    background-color: #eee;
-    color: #333;
-    border: 1px solid rgb(0 0 0 / 0.2);
+    border: 1px solid #777;
+    border-radius: 5px;
 }
 
-aside img{
-    width: 200px;
-    height: auto;
+.contact-form fieldset label {
+    display: block;
+    margin: 0.7rem 0;
 }
 
-main img{
-    width: 150px;
-    height: auto;
-    border: 1px solid #eee;
-    padding: 0;
-    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+.newsletter {
+    margin: 0.5rem 0;
 }
 
-p{
-    padding: 0;
+.contact-form button {
+    padding: 0.9rem;
+    background-color: #0B4F6C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
 }
 
-footer{
-    margin-top: 15px;
-    border-top: 1px solid #000;
-    text-align: center;
+.contact-form button:hover {
+    background-color: #003049;
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 600px) {
+    .employee-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .employee-gallery img {
+        max-width: 300px;
+    }
+
+    .contact-form {
+        padding: 1rem;
+    }
 }
