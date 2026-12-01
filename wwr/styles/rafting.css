@@ -1,233 +1,123 @@
-:root {
-    --primary-color: #0B4F6C;
-    --secondary-color: #01BAEF;
-    --accent1-color: #003049;
-    --accent2-color: #F4F4F4;
-
-    --heading-font: Georgia, serif;
-    --body-font: Arial, Helvetica, sans-serif;
-}
-
-/* Universal reset */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* General page styling */
-body {
-    font-family: var(--body-font);
-    color: var(--accent1-color);
-    background-color: var(--accent2-color);
-    line-height: 1.6;
-}
-
-header,
-main,
-footer {
-    width: 840px;
-    max-width: 95%;
-    margin: 0 auto;
-}
-
-h1,
-h2 {
-    font-family: var(--heading-font);
-    color: var(--primary-color);
-}
-
-/* Header uses CSS Grid */
-header {
-    display: grid;
-    grid-template-columns: 150px 1fr;
-    align-items: center;
-    padding: 20px;
-    background-color: white;
-}
-
-header img {
-    width: 120px;
-    height: auto;
-}
-
-/* Navigation uses Flexbox */
-header nav {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    gap: 15px;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--primary-color);
-    font-weight: bold;
-    padding: 8px;
-}
-
-nav a:hover {
-    color: var(--secondary-color);
-}
-
-/* Hero section */
-.hero {
-    position: relative;
-    margin-bottom: 25px;
-}
-
-.hero > img {
-    display: block;
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-}
-
-.hero h1 {
-    position: absolute;
-    top: 20px;
-    width: 100%;
-    padding: 16px;
-    text-align: center;
-    background-color: rgba(0, 48, 73, 0.75);
-    color: white;
-}
-
-.hero article {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    right: 20px;
-    background-color: rgba(255, 255, 255, 0.9);
-    padding: 20px;
-}
-
-.hero article img {
-    float: right;
-    width: 125px;
-    height: auto;
-    margin-left: 15px;
-    border-radius: 8px;
-}
-
-/* History section */
-.history {
+/* Contact Us page */
+.company-contact {
     padding: 20px;
     margin: 25px 0;
     background-color: white;
 }
 
-.history h2 {
+.company-contact h2,
+.employee-section h2,
+.contact-form h2 {
     text-align: center;
     margin-bottom: 20px;
 }
 
-.history-content {
+.company-contact p {
+    margin-bottom: 10px;
+}
+
+.company-contact iframe {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    border: none;
+    margin: 20px auto;
+}
+
+/* Employee profiles */
+.employee-section {
+    padding: 20px;
+    margin: 25px 0;
+    background-color: white;
+}
+
+.employee-gallery {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-.history-content img {
+.employee-gallery figure {
+    text-align: center;
+}
+
+.employee-gallery img {
     width: 100%;
-    height: 200px;
+    max-width: 220px;
+    height: 220px;
     object-fit: cover;
+    border-radius: 8px;
 }
 
-.history-content p {
-    margin-bottom: 12px;
+.employee-gallery figcaption {
+    margin-top: 8px;
+    font-weight: bold;
 }
 
-/* Adventures section */
-.adventures {
+/* Contact form */
+.contact-form {
     padding: 20px;
     margin: 25px 0;
     background-color: white;
 }
 
-.adventures h2 {
-    text-align: center;
-    margin-bottom: 20px;
+.contact-form form {
+    max-width: 600px;
+    margin: 0 auto;
 }
 
-.adventure-gallery {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 12px;
-}
-
-.adventure-gallery figure {
-    text-align: center;
-}
-
-.adventure-gallery img {
-    width: 100%;
-    height: 110px;
-    object-fit: cover;
-}
-
-.adventure-gallery figcaption {
-    font-size: 13px;
+.contact-form label {
+    display: block;
+    margin: 12px 0 5px;
     font-weight: bold;
-    margin-top: 8px;
 }
 
-/* Footer */
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #003049;
+    border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.contact-form button {
+    display: block;
     margin-top: 20px;
-    padding: 20px;
-    background-color: white;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
 }
 
-footer p {
-    margin: 0;
+.contact-form button:hover {
+    background-color: var(--accent1-color);
 }
 
-.socialmedia {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 10px;
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
-.socialmedia img {
-    width: 30px;
-    height: 30px;
-    object-fit: contain;
-}
-
-/* Responsive layout */
+/* Mobile layout for Contact Us page */
 @media screen and (max-width: 650px) {
-    header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 15px;
-    }
-
-    header nav {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .history-content {
+    .employee-gallery {
         grid-template-columns: 1fr;
     }
 
-    .adventure-gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    footer {
-        flex-direction: column;
-        text-align: center;
+    .employee-gallery img {
+        max-width: 260px;
     }
 }
