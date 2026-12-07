@@ -1,170 +1,217 @@
-/* CSS Variables */
-:root {
---primary-color: #064663;
---secondary-color: #4da8a8;
---accent1-color: #183b4e;
---accent2-color: #f4f4f4;
+<!DOCTYPE html>
+<html lang="en">
 
---heading-font: Georgia, serif;
---body-font: Arial, Helvetica, sans-serif;
-}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-/* CSS Reset */
-* {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
-}
+    <meta name="description"
+      content="Discover exciting white water rafting adventures with Rapids Rafting Company. Explore our rafting experiences, meet our team, and book your next adventure.">
 
-/* Body */
-body {
-font-family: var(--body-font);
-color: var(--accent1-color);
-background-color: #ffffff;
-}
+    <meta name="author" content="John Bosco Lubega">
 
-/* Header, Main and Footer */
-header, main, footer {
-width: 840px;
-margin: 0 auto;
-}
+    <title>Home | Rapids Rafting Company</title>
 
-/* Header */
-header {
-display: flex;
-align-items: center;
-justify-content: space-between;
-padding: 15px;
-background-color: var(--accent2-color);
-}
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
 
-header img {
-width: 100px;
-height: auto;
-}
+<body>
 
-/* Navigation */
-nav {
-display: flex;
-gap: 20px;
-align-items: center;
-}
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="images/logo.png" alt="Rapids Rafting Company Logo" width="120">
+        </a>
 
-nav a {
-text-decoration: none;
-color: var(--primary-color);
-font-weight: bold;
-}
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
 
-nav a:hover {
-color: var(--secondary-color);
-}
+    <main>
 
-/* Headings */
-h1, h2 {
-font-family: var(--heading-font);
-color: var(--primary-color);
-}
+        <!-- Hero Section -->
+        <section class="home-hero">
 
-/* General spacing */
-p, section, article {
-margin: 16px;
-padding: 8px;
-}
+            <img src="images/johnbosco.jpg" alt="Exciting white water rafting adventure">
 
-/* Hero Section */
-.hero {
-position: relative;
-width: 100%;
-}
+            <div class="hero-content">
+                <h1>Experience the Adventure of a Lifetime!</h1>
 
-.hero img {
-display: block;
-width: 100%;
-height: auto;
-}
+                <p>
+                    Discover the excitement of white water rafting
+                    with Rapids Rafting Company. Adventure,
+                    teamwork, and unforgettable memories await you.
+                </p>
 
-/* Hero Heading */
-.hero h1 {
-position: absolute;
-top: 20px;
-width: 100%;
-padding: 16px;
-text-align: center;
-opacity: 0.85;
-background-color: var(--accent1-color);
-color: #ffffff;
-}
+                <a href="trips.html" class="button">
+                    Explore Our Trips
+                </a>
+            </div>
 
-/* Hero Article */
-.hero article {
-position: absolute;
-bottom: 20px;
-left: 0;
-right: 0;
-background-color: rgba(255, 255, 255, 0.9);
-padding: 15px;
-overflow: auto;
-}
+        </section>
 
-.hero article img {
-float: right;
-width: 125px;
-height: auto;
-margin: 10px;
-border: 2px solid var(--secondary-color);
-}
+        <!-- Welcome Section -->
+        <section class="welcome-section">
 
-/* History Section */
-.history {
-text-align: center;
-padding: 20px;
-}
+            <h2>Welcome to Rapids Rafting Company</h2>
 
-.history h2 {
-margin-bottom: 15px;
-}
+            <p>
+                We believe every river tells a story and every
+                adventure creates a lasting memory. Our goal is
+                to provide exciting, safe, and memorable rafting
+                experiences for individuals, families, and groups.
+            </p>
 
-.history p {
-line-height: 1.6;
-}
+        </section>
 
-/* Adventures Section */
-.adventures {
-text-align: center;
-padding: 30px;
-min-height: 100px;
-}
+        <!-- Home Grid Content -->
+        <section class="home-grid">
 
-.adventures h2 {
-margin-bottom: 15px;
-}
+            <article class="home-card">
 
-/* Footer */
-footer {
-display: flex;
-justify-content: space-between;
-align-items: center;
-padding: 15px;
-background-color: var(--accent2-color);
-}
+                <img src="images/uganda.jpg" alt="Rafting team enjoying an outdoor adventure">
 
-footer p {
-margin: 8px;
-}
+                <div class="card-content">
 
-/* Social Media */
-.socialmedia {
-display: flex;
-gap: 12px;
-align-items: center;
-}
+                    <h2>Our Mission</h2>
 
-.socialmedia a {
-text-decoration: none;
-}
+                    <p>
+                        Our mission is to provide unforgettable
+                        rafting adventures while promoting teamwork,
+                        safety, friendship, and respect for nature.
+                        We want every visitor to enjoy an experience
+                        worth remembering.
+                    </p>
 
-.socialmedia img {
-width: 30px;
-height: 30px;
-}
+                    <a href="about.html" class="text-link">
+                        Learn About Us
+                    </a>
+
+                </div>
+
+            </article>
+
+            <article class="home-card">
+
+                <img src="images/rafting-history.jpg"
+                  alt="White water rafting on a beautiful river">
+
+                <div class="card-content">
+
+                    <h2>Our Adventures</h2>
+
+                    <p>
+                        From exciting rapids to relaxing river
+                        experiences, we offer rafting adventures
+                        designed for different interests and
+                        experience levels. Join our experienced
+                        team and discover the beauty of the river.
+                    </p>
+
+                    <a href="trips.html" class="text-link">
+                        Discover Our Trips
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Call to Action -->
+        <section class="home-cta">
+
+            <h2>Your Next Adventure Starts Here!</h2>
+
+            <p>
+                Ready to experience the excitement of white water
+                rafting? Explore our available trips and find
+                the perfect adventure for you.
+            </p>
+
+            <a href="trips.html" class="button">
+                View All Rafting Trips
+            </a>
+
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+
+            <div class="newsletter-content">
+
+                <h2>Join Our Adventure Newsletter</h2>
+
+                <p>
+                    Sign up to receive rafting news, adventure
+                    updates, special offers, and exciting
+                    announcements from our team.
+                </p>
+
+                <form action="#" method="get" class="newsletter-form">
+
+                    <div class="form-item">
+
+                        <label for="newsletter-name">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="newsletter-name" name="newsletter-name"
+                          placeholder="Enter your full name" autocomplete="name" required>
+
+                    </div>
+
+                    <div class="form-item">
+
+                        <label for="newsletter-email">
+                            Email Address
+                        </label>
+
+                        <input type="email" id="newsletter-email" name="newsletter-email"
+                          placeholder="Enter your email address" autocomplete="email" required>
+
+                    </div>
+
+                    <button type="submit">
+                        Sign Up for Updates
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 Rapids Rafting Company |
+            John Bosco Lubega
+        </p>
+
+        <nav class="socialmedia" aria-label="Social media links">
+
+            <a href="https://facebook.com" aria-label="Visit Facebook">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+
+            <a href="https://instagram.com" aria-label="Visit Instagram">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+
+            <a href="https://twitter.com" aria-label="Visit Twitter">
+                <img src="images/twitter.png" alt="Twitter">
+            </a>
+
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
